@@ -4,13 +4,13 @@ import SiteHeader from '../components/common/SiteHeader.astro';
 import RecordAvatar from '../components/common/RecordAvatar.astro';
 import { selectedProjects as projects } from '../data/selected-projects';
 ---
-<BaseLayout title="关于 · nabunana" description="我是 nabunana。读软件工程大三，写 Java 后端，也做空间视频平台全栈和 AI 编码流水线。这里放做过的项目、经历和常听的音乐。" pageClass="acg-site" lightingRegister="quiet">
+<BaseLayout title="关于 · nabunana" description="我是 nabunana。读软件工程大三，写 Java 后端，也做空间视频平台全栈和 AI 编码流水线。这里放做过的项目、经历和常听的歌。" pageClass="acg-site" lightingRegister="quiet">
   <SiteHeader current="about" />
   <main id="main" class="personal-page">
     <section class="intro" aria-labelledby="personal-title">
       <div><p class="eyeline">ABOUT ME <span>代码 / 文字 / 音乐</span></p>
         <h1 id="personal-title">你好，<br />我是 <span>nabunana</span><i>。</i></h1>
-        <ul class="tags" aria-label="个人方向"><li>Java 后端</li><li>AI 工程流</li><li>全栈开发</li><li>Yorushika / n-buna</li></ul>
+        <ul class="tags" aria-label="个人方向"><li>Java 后端</li><li>全栈踩坑</li><li>Agent 流水线</li><li>Yorushika / n-buna</li></ul>
         <a class="text-link" href="#selected">最近在做的 <span aria-hidden="true">↓</span></a>
       </div>
       <a class="record" href="/music/" aria-label="进入我的音乐页" data-about-record><span class="record-note">SIDE A / SOMEWHERE IN SUMMER</span><span class="disc"><span class="disc-label"><RecordAvatar /></span></span><span class="record-caption"><span data-about-track-name>随身带着耳机写代码。</span><span aria-hidden="true">↗</span></span></a>
@@ -19,23 +19,23 @@ import { selectedProjects as projects } from '../data/selected-projects';
       <div class="section-head"><div><p class="eyeline">01 / SELECTED WORK</p><h2 id="projects-title">做过的一些东西</h2></div><a class="text-link" href="/projects/">全部作品 ↗</a></div>
       <div class="project-grid">{projects.map((p) => <a class="project" href={p.article}><div class="project-thumb">{p.id === 'elma' ? <img src="/media/projects/elma-still.webp" alt="ELMA 小程序界面" loading="lazy" /> : p.id === 'threebody' ? <img src="/media/projects/threebody.webp" alt="三体实验室运行截图" loading="lazy" /> : <div class="code-thumb"><small>minimalloc.c / 源码节选</small><code>#define config_heap 8 * 1024<br />static uint8_t AllHeap[config_heap];</code></div>}</div><div class="project-copy"><h3>{p.name}</h3><span class="project-sub">{p.subtitle}</span><p>{p.description}</p><small>{p.tech.join(' · ')}</small></div></a>)}</div>
       <div class="minor-links">
-        <a class="minor-link" href="/blog/ai-coding-black-box/">多模型自动编码流水线（Symphony）与双模型审查实践 ↗</a>
+        <a class="minor-link" href="/blog/ai-coding-black-box/">用 Elixir/OTP 搭的多模型自动编码流水线（Symphony）↗</a>
         <a class="minor-link" href="/blog/tcg-card-pdf-layout/">把 TCG 卡牌按真实毫米尺寸排成可打印的 A4 PDF ↗</a>
       </div>
     </section>
     <section class="section background" aria-labelledby="background-title">
-      <div><p class="eyeline">02 / BACKGROUND</p><h2 id="background-title">从算法到工程</h2><p class="section-note">软件工程大三在读。<br />平时主要写 Java 后端，也做全栈交付和 AI 编码流水线，想把东西做得既稳又顺手。</p></div>
+      <div><p class="eyeline">02 / BACKGROUND</p><h2 id="background-title">从算法到工程</h2><p class="section-note">软件工程大三在读。<br />12 岁起打算法竞赛，现在写 Java 后端，也自己做前端页面、整 Linux 环境和管住 AI 写代码的门禁。</p></div>
       <div class="experience-list">
-        <article><span class="row-number">01</span><div><h3>算法与底层</h3><p>从初高中打算法竞赛开始写代码，拿过蓝桥杯全国一等奖和 CCPC 的奖牌。后来发现光刷题还不够，自己动手写个内存分配器、算算天体轨道这类小轮子，才能把内存布局和边界条件真正摸透。</p><details><summary>竞赛记录 <span>+</span></summary><p>蓝桥杯 C/C++ 组全国一等奖；CCPC 省赛银牌、铜牌与国赛铜牌；NOIP 省级二等奖。</p></details></div></article>
-        <article><span class="row-number">02</span><div><h3>后端与全栈工程</h3><p>暑期做过低代码平台通用导出组件的后端实习，也在 4DGS / 空间视频平台团队负责全栈开发。从多模块拆分、流式导出控制内存，到核心库表收敛、管理后台原型和官网前端落地，习惯把参数校验、文档和容器部署串成完整闭环。</p><details><summary>经历与技术栈 <span>+</span></summary><p><strong>低代码通用导出组件（后端实习）</strong>：拆分为五层模块并以 Starter 接入，用 Apache POI SXSSF 分页流式写出控制堆内存，接入 Nacos / OpenFeign 微服务并完成 Docker 部署验证。</p><p><strong>4DGS / 空间视频平台（团队全栈）</strong>：负责资源平台后端接口与多端共用的基础表收敛，以及 Vue 3 管理后台和官网页面的交互与四态打磨。</p><p><strong>常用技术</strong>：Java 17 / Spring Boot / PostgreSQL / Redis / MyBatis-Plus / Spring Data JPA；Vue 3 / TypeScript / uni-app；Docker / Nginx / Linux。</p></details></div></article>
-        <article><span class="row-number">03</span><div><h3>AI 工程流与多模型协作</h3><p>把主力环境迁回 Ubuntu 之后，不再只是拿 AI 当结对聊天的助手，而是给它立好沙箱边界和检查门禁：主力强模型少拆步，编码和审查换不同模型来做，最后自己守在需求拆分与验收两头。</p><details><summary>流水线与方法 <span>+</span></summary><p><strong>多模型自动编码流水线（Symphony）</strong>：基于 Elixir/OTP 拉取任务，按状态机串起编码、沙箱外自动化测试门禁和只读独立审查，通过后创建 Draft PR，最终合并由人工完成。</p><p><strong>工程约束</strong>：硬规则交给测试与静态检查兜底，跨会话靠任务卡与结果文件交接；持续清理死代码与过期文档，把代码本身当成最可信的上下文。</p></details></div></article>
+        <article><span class="row-number">01</span><div><h3>算法与底层</h3><p>12 岁开始打算法竞赛，拿过蓝桥杯和 CCPC 的奖。打比赛只管输入输出对不对，后来真正面试和写项目时被追问 CPU 怎么取指令、慢 SQL 的执行计划怎么读、JIT 怎么接手热点代码，才发现光背名词一问就空。自己拿 8KB 静态数组手写 malloc/free、拆开三体模拟器的积分和 WebSocket 链路，比刷题更能看清程序怎么跑。</p><details><summary>竞赛记录 <span>+</span></summary><p>蓝桥杯 C/C++ 组全国一等奖；CCPC 省赛银牌、铜牌与国赛铜牌；NOIP 省级二等奖。</p></details></div></article>
+        <article><span class="row-number">02</span><div><h3>后端、数据库与界面</h3><p>暑期实习做了低代码平台的通用导出组件：怕几万行数据把堆内存撑爆，用 POI SXSSF 分页往磁盘临时文件刷行，拆成五个模块打成 Starter，接上 Nacos 和 OpenFeign 跑在 Docker 里。最近在 4DGS / 空间视频平台团队做全栈，一面把旧库表往核心模型收敛，盯住 Service 里不准裸拼 SQL 和跨模块偷调；一面用 Vue 3 改管理后台和官网，顺带记了本「审美账本」，把大标题收负字距、只留三档字重这些规矩一条条抠出来。</p><details><summary>技术取舍与常用栈 <span>+</span></summary><p>引入新组件前习惯先算复杂度账：单机加索引、原子 SQL 和事务能搞定的，不急着一上来就上分布式锁或消息队列。常用 Java 17、Spring Boot、PostgreSQL、MyBatis-Plus / JPA 和 Redis；前端写 Vue 3、TypeScript 和 uni-app，部署走 Docker、Nginx 和 Linux。</p><p>手头在跑的几个小项目里，最常打开的「饭点电波」也是被每天中午选店滑半小时逼出来的，高德召回、风险分档、候选落库，现在能在微信直接搜到。</p></details></div></article>
+        <article><span class="row-number">03</span><div><h3>在 Ubuntu 上管住 AI 写代码</h3><p>受够了 Windows 下跑终端和工具链的隔阂，把主力系统搬回了 Ubuntu，连 KDE Wayland 下微信和 VS Code 的 fcitx5 输入法都折腾了一圈 .desktop 才打上中文。平时大量用 Codex 和 Claude Code 写代码，但也实打实被 AI 写出来的 800 行长方法和「防御性辩解文档」坑过——改完 bug 顺手在文档里圆谎，下一个模型读到又跟着写歪。</p><details><summary>后来怎么管它们 <span>+</span></summary><p>干脆用 Elixir/OTP 搭了 Symphony 流水线：跨会话靠任务卡和结果文件交接，不用聊天记录凑合；写代码和做审查换不同模型，沙箱外卡死自动化测试和静态检查，跑不过就直接退回。合并和推送必须自己点头，平时也顺手把死代码和过期文档删掉，让能跑通的代码自己当上下文。</p></details></div></article>
       </div>
     </section>
     <section class="section" aria-labelledby="offscreen-title">
       <div class="section-head"><div><p class="eyeline">03 / OFF THE CLOCK</p><h2 id="offscreen-title">代码之外</h2></div><span class="handwritten">また、どこかで。</span></div>
-      <div class="interest-grid"><a href="/music/"><span class="interest-symbol" aria-hidden="true">♫</span><h3>音乐</h3><p>Yorushika、n-buna、Vocaloid。<br />写代码时常循环的几张专辑，和双语歌词播放器一起放在音乐页。</p><span class="text-link">去听听 ↗</span></a><a href="/blog/"><span class="interest-symbol" aria-hidden="true">✎</span><h3>文章与日常</h3><p>记录踩过的工程坑、Agent 边界实验，偶尔写写看过的动画和日常随笔。</p><span class="text-link">翻翻文章 ↗</span></a></div>
+      <div class="interest-grid"><a href="/music/"><span class="interest-symbol" aria-hidden="true">♫</span><h3>音乐</h3><p>Yorushika、n-buna、Vocaloid。<br />写代码时一直循环那几张专辑，自己整了个带日中双语歌词的播放器挂在音乐页。</p><span class="text-link">去听听 ↗</span></a><a href="/blog/"><span class="interest-symbol" aria-hidden="true">✎</span><h3>文章、动画与 RSS</h3><p>服务器和 Agent 踩过的坑会写成长文；还在用 RSS 订阅想看的人，看动画也不打分排名，只在 Bangumi 上记进度。</p><span class="text-link">翻翻文章 ↗</span></a></div>
     </section>
-    <footer class="personal-footer"><div><p class="eyeline">ELSEWHERE</p><h2>想交流随时找我。</h2><p>正在找 Java 后端开发的实习 / 校招机会。<br />如果你对我做的项目、代码或者 AI 工程实践感兴趣，欢迎随时交流。</p></div><div class="footer-links"><a href="https://github.com/dailiuyi" target="_blank" rel="me noopener noreferrer">GitHub <span>↗</span></a><a href="/projects/">全部作品 <span>↗</span></a><a href="/blog/">文章 <span>↗</span></a><a href="/rss.xml">订阅 RSS <span>↗</span></a></div><small class="signature">nabunana <span>CODE · WORDS · MUSIC</span></small></footer>
+    <footer class="personal-footer"><div><p class="eyeline">ELSEWHERE</p><h2>想交流随时找我。</h2><p>正在找 Java 后端开发的实习 / 校招机会。<br />如果你对我做的项目、踩过的坑或者 Agent 工程化感兴趣，欢迎随时来聊。</p></div><div class="footer-links"><a href="https://github.com/dailiuyi" target="_blank" rel="me noopener noreferrer">GitHub <span>↗</span></a><a href="/projects/">全部作品 <span>↗</span></a><a href="/blog/">文章 <span>↗</span></a><a href="/rss.xml">订阅 RSS <span>↗</span></a></div><small class="signature">nabunana <span>CODE · WORDS · MUSIC</span></small></footer>
   </main>
   <script>
     let aboutAbort: AbortController | undefined;

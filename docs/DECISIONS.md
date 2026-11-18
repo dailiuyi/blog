@@ -193,7 +193,6 @@
 1. **竞赛与求职口径确认**：
    - 蓝桥杯 C/C++ 组统一采用「全国一等奖」（替代此前「国赛二等奖、省赛一等奖」）。
    - 关于页页尾保留「正在找 Java 后端开发的实习 / 校招机会」，首页 `A LITTLE ABOUT ME` 同步为「大三，正在找 Java 后端实习」。
-2. **经历与代表作口径（遵循 `DESIGN_LANGUAGE.md` 隐私边界）**：
-   - 经历 `02` 更新为「低代码通用导出组件后端实习 + 4DGS / 空间视频平台全栈」，不暴露公司名、同事姓名、内部表结构或未公开排期。
-   - 经历 `03` 升级为「Ubuntu 环境下的 AI 工程流与多模型协作（Symphony 自动编码流水线、沙箱外测试门禁、只读独立审查与文件交接）」。
-   - `src/data/selected-projects.ts` 中 ELMA 同步为微信小程序「饭点电波」已备案上线现状，首页首屏与 `/about/` 保持联动。
+2. **经历与代表作口径（遵循 `DESIGN_LANGUAGE.md` 隐私边界与 `oil-tone` 去 AI 味）**：
+   - 经历 `01`~`03` 从 Obsidian 笔记取材：12 岁竞赛起步与底层机制对照（`drafts/2026-09-23-java-interview-basics.md`）、低代码 POI SXSSF 导出组件实习 + 4DGS 空间视频平台全栈与「审美账本」约束（`notes/系统设计/Spring Boot工程分层架构与规范.md`、`notes/设计/审美账本.md`）、Ubuntu / KDE Wayland 环境迁移与被 AI 冗余注释坑过后搭起 Elixir/OTP 流水线（`notes/环境/desktop-apps.md`、`articles/工程实践/code-as-context-cleanup.md`），不暴露公司名、同事姓名、内部表数量或未公开排期。
+   - `src/data/selected-projects.ts` 中 ELMA 同步为微信小程序「饭点电波」已上线现状，首页首屏与 `/about/` 保持联动。
