@@ -1,10 +1,10 @@
 const elmaProject = {
   id: 'elma',
   name: 'ELMA',
-  subtitle: '今天吃什么',
-  description: '每天中午不知道吃什么时写的。输入预算和距离，在附近随机挑一家，还能换同轮备选。最重要的是把每次的选择理由存下来，避免下次又纠结。',
-  detail: '把一次推荐的候选和依据保存下来，让选择可以复盘。',
-  tech: ['Java', 'Spring Boot', 'Vue'],
+  subtitle: '饭点电波 · 今天吃什么',
+  description: '不想在点评里来回滑半小时时写的。输入预算和距离，过滤高风险门店后只给一家推荐，同轮最多在 6 个备选里切换；已以微信小程序「饭点电波」备案上线。',
+  detail: '多源召回、四档风险评估，候选名单与得分落库可重放。',
+  tech: ['Java', 'Spring Boot', 'PostgreSQL', 'uni-app'],
   article: '/blog/elma-low-regret/',
   repo: 'https://github.com/dailiuyi/elma-gohan',
 } as const;
