@@ -2,8 +2,11 @@
 title: "这个夏天看过的动画"
 description: "没做排名，只记下几段过了一阵子还会想起来的内容。"
 published: 2026-08-12T21:00:00+08:00
+draft: false
 category: ACG
 tags: [Anime, ACG, Life]
+featured: false
+author: nabunana
 readingTime: "2 min"
 ---
 
